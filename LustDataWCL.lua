@@ -5,7 +5,7 @@
 -- scripts/update-lustdata.ts. Do not edit by hand — hand-curated
 -- overrides belong in LustData.lua instead.
 --
--- Generated: 2026-12-24T14:40:58.617Z
+-- Generated: 2026-12-31T14:38:20.737Z
 --
 -- Call shapes (matched in-game by fuzzy boss-name comparison):
 --   { type = "boss", bossName = X }             lust on that boss engage
@@ -18,28 +18,28 @@ ZugZugKeysWclLustData = {
   ["Altar of Fangs"] = {
     runsAnalyzed = 5,
     keystoneLevels = "24/24/24/24/24",
-    generatedAt = "2026-12-24T14:40:58.617Z",
+    generatedAt = "2026-12-31T14:38:20.737Z",
     calls = {
-      { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 22217 },
-      { type = "afterBoss", anchorBossName = "Rav'i", pullOffset = 1, support = 4, runsAnalyzed = 5, atMs = 676605 },
+      { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 21223 },
+      { type = "afterBoss", anchorBossName = "Rav'i", pullOffset = 1, support = 4, runsAnalyzed = 5, atMs = 663444 },
     },
     cohorts = {
       p1 = {
         runsAnalyzed = 100,
         keystoneLevels = "22",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 97, runsAnalyzed = 100, atMs = 23687 },
-          { type = "afterBoss", anchorBossName = "Rav'i", pullOffset = 1, support = 96, runsAnalyzed = 100, atMs = 640397 },
+          { type = "afterBoss", pullOffset = 1, support = 97, runsAnalyzed = 100, atMs = 23325 },
+          { type = "afterBoss", anchorBossName = "Rav'i", pullOffset = 1, support = 96, runsAnalyzed = 100, atMs = 638381 },
         },
       },
       p01 = {
         runsAnalyzed = 100,
         keystoneLevels = "23",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 100, runsAnalyzed = 100, atMs = 22651 },
-          { type = "afterBoss", anchorBossName = "Rav'i", pullOffset = 1, support = 96, runsAnalyzed = 100, atMs = 667423 },
+          { type = "afterBoss", pullOffset = 1, support = 100, runsAnalyzed = 100, atMs = 22846 },
+          { type = "afterBoss", anchorBossName = "Rav'i", pullOffset = 1, support = 96, runsAnalyzed = 100, atMs = 659632 },
         },
       },
     },
@@ -47,92 +47,95 @@ ZugZugKeysWclLustData = {
   ["Den of Nalorakk"] = {
     runsAnalyzed = 5,
     keystoneLevels = "25/25/25/25/25",
-    generatedAt = "2026-12-24T14:40:58.617Z",
+    generatedAt = "2026-12-31T14:38:20.737Z",
     calls = {
-      { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 40254 },
+      { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 42108 },
       { type = "afterBoss", anchorBossName = "The Hoardmonger", pullOffset = 2, support = 3, runsAnalyzed = 5, atMs = 723782 },
-      { type = "afterBoss", anchorBossName = "Sentinel of Winter", pullOffset = 2, support = 4, runsAnalyzed = 5, atMs = 1362557 },
+      { type = "afterBoss", anchorBossName = "Sentinel of Winter", pullOffset = 2, support = 3, runsAnalyzed = 5, atMs = 1350972 },
     },
     cohorts = {
       p1 = {
-        runsAnalyzed = 99,
+        runsAnalyzed = 100,
         keystoneLevels = "23",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 97, runsAnalyzed = 99, atMs = 41419 },
-          { type = "afterBoss", anchorBossName = "The Hoardmonger", pullOffset = 2, support = 70, runsAnalyzed = 99, atMs = 658945 },
+          { type = "afterBoss", pullOffset = 1, support = 98, runsAnalyzed = 100, atMs = 40529 },
+          { type = "afterBoss", anchorBossName = "The Hoardmonger", pullOffset = 2, support = 75, runsAnalyzed = 100, atMs = 655988 },
         },
       },
       p01 = {
         runsAnalyzed = 100,
         keystoneLevels = "24",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 100, runsAnalyzed = 100, atMs = 42152 },
+          { type = "afterBoss", pullOffset = 1, support = 99, runsAnalyzed = 100, atMs = 42263 },
+          { type = "afterBoss", anchorBossName = "The Hoardmonger", pullOffset = 2, support = 55, runsAnalyzed = 100, atMs = 683998 },
         },
       },
     },
   },
   ["King's Rest"] = {
     runsAnalyzed = 5,
-    keystoneLevels = "24/24/24/24/24",
-    generatedAt = "2026-12-24T14:40:58.617Z",
+    keystoneLevels = "25/24/24/24/24",
+    generatedAt = "2026-12-31T14:38:20.737Z",
     calls = {
-      { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 46821 },
+      { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 46529 },
+      { type = "boss", bossName = "The Council of Tribes", support = 3, runsAnalyzed = 5, atMs = 1267592 },
       { type = "boss", bossName = "King Dazar", support = 3, runsAnalyzed = 5, atMs = 1790902 },
     },
     cohorts = {
       p1 = {
         runsAnalyzed = 100,
-        keystoneLevels = "22",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        keystoneLevels = "23",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 93, runsAnalyzed = 100, atMs = 50731 },
-          { type = "boss", bossName = "King Dazar", support = 87, runsAnalyzed = 100, atMs = 1638692 },
+          { type = "afterBoss", pullOffset = 1, support = 97, runsAnalyzed = 100, atMs = 48734 },
+          { type = "boss", bossName = "King Dazar", support = 71, runsAnalyzed = 100, atMs = 1727045 },
         },
       },
       p01 = {
         runsAnalyzed = 100,
-        keystoneLevels = "23",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        keystoneLevels = "24",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 98, runsAnalyzed = 100, atMs = 48195 },
-          { type = "boss", bossName = "King Dazar", support = 65, runsAnalyzed = 100, atMs = 1732334 },
+          { type = "afterBoss", pullOffset = 1, support = 99, runsAnalyzed = 100, atMs = 46447 },
+          { type = "afterBoss", anchorBossName = "The Golden Serpent", pullOffset = 2, support = 58, runsAnalyzed = 100, atMs = 649896 },
+          { type = "boss", bossName = "The Council of Tribes", support = 94, runsAnalyzed = 100, atMs = 1270968 },
+          { type = "boss", bossName = "King Dazar", support = 96, runsAnalyzed = 100, atMs = 1876440 },
         },
       },
     },
   },
   ["Murder Row"] = {
     runsAnalyzed = 5,
-    keystoneLevels = "25/25/25/24/24",
-    generatedAt = "2026-12-24T14:40:58.617Z",
+    keystoneLevels = "25/25/25/25/25",
+    generatedAt = "2026-12-31T14:38:20.737Z",
     calls = {
-      { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 20303 },
-      { type = "boss", bossName = "Zaen Bladesorrow", support = 5, runsAnalyzed = 5, atMs = 624452 },
-      { type = "boss", bossName = "Xathuux the Annihilator", support = 4, runsAnalyzed = 5, atMs = 1249583 },
-      { type = "boss", bossName = "Lithiel Cinderfury", support = 4, runsAnalyzed = 5, atMs = 1869303 },
+      { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 20386 },
+      { type = "boss", bossName = "Zaen Bladesorrow", support = 5, runsAnalyzed = 5, atMs = 626936 },
+      { type = "boss", bossName = "Xathuux the Annihilator", support = 5, runsAnalyzed = 5, atMs = 1262731 },
+      { type = "boss", bossName = "Lithiel Cinderfury", support = 5, runsAnalyzed = 5, atMs = 1873247 },
     },
     cohorts = {
       p1 = {
         runsAnalyzed = 100,
         keystoneLevels = "23",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 80, runsAnalyzed = 100, atMs = 21259 },
-          { type = "boss", bossName = "Zaen Bladesorrow", support = 72, runsAnalyzed = 100, atMs = 624920 },
-          { type = "boss", bossName = "Xathuux the Annihilator", support = 50, runsAnalyzed = 100, atMs = 1221817 },
-          { type = "boss", bossName = "Lithiel Cinderfury", support = 57, runsAnalyzed = 100, atMs = 1635134 },
+          { type = "afterBoss", pullOffset = 1, support = 80, runsAnalyzed = 100, atMs = 21477 },
+          { type = "boss", bossName = "Zaen Bladesorrow", support = 69, runsAnalyzed = 100, atMs = 624920 },
+          { type = "boss", bossName = "Lithiel Cinderfury", support = 63, runsAnalyzed = 100, atMs = 1619737 },
         },
       },
       p01 = {
         runsAnalyzed = 100,
         keystoneLevels = "24",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 93, runsAnalyzed = 100, atMs = 20997 },
-          { type = "boss", bossName = "Zaen Bladesorrow", support = 93, runsAnalyzed = 100, atMs = 624553 },
-          { type = "boss", bossName = "Xathuux the Annihilator", support = 98, runsAnalyzed = 100, atMs = 1234460 },
-          { type = "boss", bossName = "Lithiel Cinderfury", support = 99, runsAnalyzed = 100, atMs = 1851473 },
+          { type = "afterBoss", pullOffset = 1, support = 94, runsAnalyzed = 100, atMs = 20475 },
+          { type = "boss", bossName = "Zaen Bladesorrow", support = 94, runsAnalyzed = 100, atMs = 624113 },
+          { type = "boss", bossName = "Xathuux the Annihilator", support = 95, runsAnalyzed = 100, atMs = 1234100 },
+          { type = "boss", bossName = "Lithiel Cinderfury", support = 96, runsAnalyzed = 100, atMs = 1843299 },
         },
       },
     },
@@ -140,7 +143,7 @@ ZugZugKeysWclLustData = {
   ["Ruby Life Pools"] = {
     runsAnalyzed = 5,
     keystoneLevels = "24/24/24/24/24",
-    generatedAt = "2026-12-24T14:40:58.617Z",
+    generatedAt = "2026-12-31T14:38:20.737Z",
     calls = {
       { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 22654 },
       { type = "afterBoss", anchorBossName = "Kokia Blazehoof", pullOffset = 2, support = 3, runsAnalyzed = 5, atMs = 1228584 },
@@ -149,18 +152,18 @@ ZugZugKeysWclLustData = {
       p1 = {
         runsAnalyzed = 99,
         keystoneLevels = "22",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 95, runsAnalyzed = 99, atMs = 24903 },
-          { type = "boss", bossName = "Kyrakka and Erkhart Stormvein", support = 61, runsAnalyzed = 99, atMs = 1399036 },
+          { type = "afterBoss", pullOffset = 1, support = 95, runsAnalyzed = 99, atMs = 24706 },
+          { type = "boss", bossName = "Kyrakka and Erkhart Stormvein", support = 71, runsAnalyzed = 99, atMs = 1392068 },
         },
       },
       p01 = {
         runsAnalyzed = 100,
         keystoneLevels = "23",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 97, runsAnalyzed = 100, atMs = 23436 },
+          { type = "afterBoss", pullOffset = 1, support = 98, runsAnalyzed = 100, atMs = 23639 },
         },
       },
     },
@@ -168,28 +171,29 @@ ZugZugKeysWclLustData = {
   ["Temple of Sethraliss"] = {
     runsAnalyzed = 5,
     keystoneLevels = "24/24/24/24/24",
-    generatedAt = "2026-12-24T14:40:58.617Z",
+    generatedAt = "2026-12-31T14:38:20.737Z",
     calls = {
-      { type = "afterBoss", pullOffset = 1, support = 4, runsAnalyzed = 5, atMs = 25638 },
+      { type = "afterBoss", pullOffset = 1, support = 4, runsAnalyzed = 5, atMs = 25861 },
+      { type = "boss", bossName = "Merektha", support = 3, runsAnalyzed = 5, atMs = 676574 },
     },
     cohorts = {
       p1 = {
         runsAnalyzed = 100,
         keystoneLevels = "22",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 95, runsAnalyzed = 100, atMs = 24945 },
-          { type = "boss", bossName = "Merektha", support = 59, runsAnalyzed = 100, atMs = 660088 },
-          { type = "boss", bossName = "Avatar of Sethraliss", support = 87, runsAnalyzed = 100, atMs = 1557342 },
+          { type = "afterBoss", pullOffset = 1, support = 96, runsAnalyzed = 100, atMs = 25109 },
+          { type = "boss", bossName = "Merektha", support = 72, runsAnalyzed = 100, atMs = 660620 },
+          { type = "boss", bossName = "Avatar of Sethraliss", support = 90, runsAnalyzed = 100, atMs = 1550360 },
         },
       },
       p01 = {
         runsAnalyzed = 100,
         keystoneLevels = "23",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 95, runsAnalyzed = 100, atMs = 24399 },
-          { type = "boss", bossName = "Galvazzt", support = 60, runsAnalyzed = 100, atMs = 1228642 },
+          { type = "afterBoss", pullOffset = 1, support = 98, runsAnalyzed = 100, atMs = 24404 },
+          { type = "boss", bossName = "Avatar of Sethraliss", support = 52, runsAnalyzed = 100, atMs = 1617087 },
         },
       },
     },
@@ -197,31 +201,31 @@ ZugZugKeysWclLustData = {
   ["The Blinding Vale"] = {
     runsAnalyzed = 5,
     keystoneLevels = "25/25/24/24/24",
-    generatedAt = "2026-12-24T14:40:58.617Z",
+    generatedAt = "2026-12-31T14:38:20.737Z",
     calls = {
-      { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 35050 },
-      { type = "boss", bossName = "Ikuzz the Light Hunter", support = 5, runsAnalyzed = 5, atMs = 734919 },
-      { type = "boss", bossName = "Ziekett", support = 5, runsAnalyzed = 5, atMs = 1411256 },
+      { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 39169 },
+      { type = "boss", bossName = "Ikuzz the Light Hunter", support = 5, runsAnalyzed = 5, atMs = 703372 },
+      { type = "boss", bossName = "Ziekett", support = 5, runsAnalyzed = 5, atMs = 1363725 },
     },
     cohorts = {
       p1 = {
         runsAnalyzed = 99,
         keystoneLevels = "23",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 99, runsAnalyzed = 99, atMs = 35697 },
-          { type = "boss", bossName = "Ikuzz the Light Hunter", support = 99, runsAnalyzed = 99, atMs = 688476 },
-          { type = "boss", bossName = "Ziekett", support = 99, runsAnalyzed = 99, atMs = 1400656 },
+          { type = "afterBoss", pullOffset = 1, support = 98, runsAnalyzed = 99, atMs = 35222 },
+          { type = "boss", bossName = "Ikuzz the Light Hunter", support = 98, runsAnalyzed = 99, atMs = 681800 },
+          { type = "boss", bossName = "Ziekett", support = 98, runsAnalyzed = 99, atMs = 1388042 },
         },
       },
       p01 = {
         runsAnalyzed = 100,
         keystoneLevels = "24",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 97, runsAnalyzed = 100, atMs = 35399 },
-          { type = "boss", bossName = "Ikuzz the Light Hunter", support = 98, runsAnalyzed = 100, atMs = 731286 },
-          { type = "boss", bossName = "Ziekett", support = 97, runsAnalyzed = 100, atMs = 1487470 },
+          { type = "afterBoss", pullOffset = 1, support = 96, runsAnalyzed = 100, atMs = 35794 },
+          { type = "boss", bossName = "Ikuzz the Light Hunter", support = 97, runsAnalyzed = 100, atMs = 719628 },
+          { type = "boss", bossName = "Ziekett", support = 97, runsAnalyzed = 100, atMs = 1470854 },
         },
       },
     },
@@ -229,31 +233,31 @@ ZugZugKeysWclLustData = {
   ["Voidscar Arena"] = {
     runsAnalyzed = 5,
     keystoneLevels = "24/24/24/24/24",
-    generatedAt = "2026-12-24T14:40:58.617Z",
+    generatedAt = "2026-12-31T14:38:20.737Z",
     calls = {
       { type = "afterBoss", pullOffset = 1, support = 5, runsAnalyzed = 5, atMs = 24969 },
-      { type = "boss", bossName = "Atroxus", support = 5, runsAnalyzed = 5, atMs = 781124 },
+      { type = "boss", bossName = "Atroxus", support = 5, runsAnalyzed = 5, atMs = 797481 },
       { type = "boss", bossName = "Charonus", support = 5, runsAnalyzed = 5, atMs = 1443544 },
     },
     cohorts = {
       p1 = {
         runsAnalyzed = 100,
         keystoneLevels = "22",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 99, runsAnalyzed = 100, atMs = 26028 },
-          { type = "boss", bossName = "Atroxus", support = 99, runsAnalyzed = 100, atMs = 748709 },
-          { type = "boss", bossName = "Charonus", support = 98, runsAnalyzed = 100, atMs = 1392082 },
+          { type = "afterBoss", pullOffset = 1, support = 99, runsAnalyzed = 100, atMs = 26473 },
+          { type = "boss", bossName = "Atroxus", support = 98, runsAnalyzed = 100, atMs = 744549 },
+          { type = "boss", bossName = "Charonus", support = 97, runsAnalyzed = 100, atMs = 1382638 },
         },
       },
       p01 = {
         runsAnalyzed = 100,
         keystoneLevels = "23",
-        generatedAt = "2026-12-24T14:40:58.617Z",
+        generatedAt = "2026-12-31T14:38:20.737Z",
         calls = {
-          { type = "afterBoss", pullOffset = 1, support = 100, runsAnalyzed = 100, atMs = 25673 },
-          { type = "boss", bossName = "Atroxus", support = 99, runsAnalyzed = 100, atMs = 782156 },
-          { type = "boss", bossName = "Charonus", support = 98, runsAnalyzed = 100, atMs = 1448926 },
+          { type = "afterBoss", pullOffset = 1, support = 99, runsAnalyzed = 100, atMs = 26058 },
+          { type = "boss", bossName = "Atroxus", support = 98, runsAnalyzed = 100, atMs = 770477 },
+          { type = "boss", bossName = "Charonus", support = 97, runsAnalyzed = 100, atMs = 1434930 },
         },
       },
     },
